@@ -10,18 +10,18 @@
 
 ## Install
 
-Add the tap once:
-
-```sh
-brew tap aaronmallen/tap https://aaronmallen.dev/aaron/homebrew-tap.git
-```
-
-Then install what you want:
+Install what you want:
 
 ```sh
 brew install --cask aaronmallen/tap/mako
 brew install aaronmallen/tap/mako-agent
 brew install aaronmallen/tap/tntop
+```
+
+This takes the packages from the copy of this tap on GitHub. To take them from its home, add the tap first:
+
+```sh
+brew tap aaronmallen/tap https://aaronmallen.dev/aaron/homebrew-tap.git
 ```
 
 ### Mako

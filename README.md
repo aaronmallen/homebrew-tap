@@ -4,6 +4,7 @@
 
 | Name                                         | What it is                                  | Runs on                    |
 | -------------------------------------------- | ------------------------------------------- | -------------------------- |
+| [goldfish](https://goldfish.aaronmallen.dev) | Shared memory for agents                    | macOS, Linux               |
 | [mako](https://mako.aaronmallen.dev)         | Shows the stats of every host in a home lab | macOS                      |
 | [mako-agent](https://mako.aaronmallen.dev)   | Sends the stats of a host to Mako           | macOS, Linux               |
 | [tntop](https://aaronmallen.dev/aaron/tntop) | Monitors a TrueNAS server from a terminal   | macOS ARM64, Linux x86-64  |
@@ -13,6 +14,7 @@
 Install what you want:
 
 ```sh
+brew install --cask aaronmallen/tap/goldfish
 brew install --cask aaronmallen/tap/mako
 brew install aaronmallen/tap/mako-agent
 brew install aaronmallen/tap/tntop

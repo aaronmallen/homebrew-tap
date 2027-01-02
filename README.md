@@ -37,8 +37,15 @@ Start it, and have it start when you log in:
 brew services start mako-agent
 ```
 
-Anyone who can reach port 7332 can read the stats of the host, its software and its open ports. Keep that port on a
+Anyone who can reach port 7332 can read the basics of the host, such as CPU, memory and disks. Keep that port on a
 network you trust.
+
+Processes, containers, software, open ports and the change log show only in a Mako that you approve. In Mako, open
+Servers, press "Not approved" of the host, then "Ask for approval". Then run this on the host:
+
+```sh
+mako-agent approve
+```
 
 Homebrew updates this agent, so the "Update" button in Mako does not. Run this in its place:
 
@@ -48,4 +55,4 @@ brew services restart mako-agent
 ```
 
 The [install script](https://mako.aaronmallen.dev) also sets up the agent. Use one of the two, not both. Use the script
-to change the address it listens on, or to keep the software and ports of the host private.
+to change the address it listens on, or to keep the software and ports of the host from approved Makos too.

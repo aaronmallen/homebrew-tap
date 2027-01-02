@@ -10,25 +10,25 @@ class MakoAgent < Formula
 
   on_macos do
     on_arm do
-      url "https://aaronmallen.dev/aaron/mako/releases/download/26.12.4/mako-agent-26.12.4-aarch64-apple-darwin.tar.gz"
-      sha256 "b4638a22baf5adc9b2a2c9cff7183c38f573c8e10184524f5dc9a97fc3fb7f45"
+      url "https://aaronmallen.dev/aaron/mako/releases/download/27.1.1/mako-agent-27.1.1-aarch64-apple-darwin.tar.gz"
+      sha256 "a15c8d8bf7982a2c2f4a24fd40fee53856d29ce10d7e71d3900a2a0f4c0d3124"
     end
 
     on_intel do
-      url "https://aaronmallen.dev/aaron/mako/releases/download/26.12.4/mako-agent-26.12.4-x86_64-apple-darwin.tar.gz"
-      sha256 "954401a0c54c85cd037da863ba4b6741216b3f7a6a269b51a3bdcd115a0cedae"
+      url "https://aaronmallen.dev/aaron/mako/releases/download/27.1.1/mako-agent-27.1.1-x86_64-apple-darwin.tar.gz"
+      sha256 "794a9e1bbe0e5c8c7af1a846affd2d8bd23aa9edf2af2be8771c9e11f6ea54bd"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://aaronmallen.dev/aaron/mako/releases/download/26.12.4/mako-agent-26.12.4-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "f5719d604d449333f91aab214ec5dc0baefae652d311920bb2c9a831687138f2"
+      url "https://aaronmallen.dev/aaron/mako/releases/download/27.1.1/mako-agent-27.1.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7b7cbaaa67c96fda63ff38ea0f1b7fa462bfaad49289520ac2ef0bf9a3a3788b"
     end
 
     on_intel do
-      url "https://aaronmallen.dev/aaron/mako/releases/download/26.12.4/mako-agent-26.12.4-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d336f9793b26c1fc37e11f354c9a7047187157de09efd847712763006a7bf400"
+      url "https://aaronmallen.dev/aaron/mako/releases/download/27.1.1/mako-agent-27.1.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "2f8e597471a093dcec2d18dd1607a5a9c1eab83575a72a554d7a68a6848cac81"
     end
   end
 
@@ -38,8 +38,12 @@ class MakoAgent < Formula
 
   def caveats
     <<~EOS
-      Anyone who can reach port 7332 can read the stats of this host, its software and its open ports.
+      Anyone who can reach port 7332 can read the basics of this host, such as CPU, memory and disks.
       Keep that port on a network you trust.
+
+      Processes, containers, software, open ports and the change log show only in a Mako that you approve.
+      In Mako, open Servers, press "Not approved" of this host, then "Ask for approval". Then run here:
+        mako-agent approve
 
       Homebrew updates this agent, so it refuses the order to update from Mako. Do not run
       "mako-agent update". Use "brew upgrade mako-agent", then "brew services restart mako-agent".
